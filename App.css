@@ -1,0 +1,86 @@
+/* Background */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 30px;
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.card h2 {
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.card input:focus {
+  border-color: #4facfe;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+/* Primary button */
+.primary {
+  background-color: #4facfe;
+  color: white;
+}
+
+.primary:hover {
+  background-color: #3a8de0;
+}
+
+/* Secondary button */
+.secondary {
+  background-color: #ccc;
+}
+
+.secondary:hover {
+  background-color: #aaa;
+}
+
+/* Error */
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Result */
+.result {
+  margin-top: 15px;
+  background: #f1f9ff;
+  padding: 10px;
+  border-radius: 10px;
+}
